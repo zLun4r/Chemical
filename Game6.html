@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Chemical Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* ปุ่มทั่วไป */
+        .btn {
+            border: none;
+            color: black;
+            padding: 15px 32px;
+            text-align: center;
+            font-size: 20px;
+            margin: 10px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* ปุ่มแต่ละสี */
+        .btn1 { background-color: #EEEEEE; }  /* แดง */
+        .btn1:hover { background-color: gray; transform: scale(1.05); }
+
+        .btn2 { background-color: #EEEEEE; }  /* น้ำเงิน */
+        .btn2:hover { background-color: gray; transform: scale(1.05); }
+
+    </style>
+</head>
+<body>
+    <center>
+        <font size="50"><b>Chemical Quiz</b></font>
+        <br>
+        <font size="45"><b>ปฏิกริยาจากภาพ ภาพไหนเป็นปฏิกริยา<font color="3498DB">ดูด</font>ความร้อน</font>
+        <br><br>
+        <img src="https://media.discordapp.net/attachments/1017417880129765467/1412051839540793527/image.png?ex=68b6e341&is=68b591c1&hm=912f197b31d794f6f4aecab6a70723ab9ca6277c8ee4d8c2879044d687d5927c&=&format=webp&quality=lossless&width=550&height=236" weight="540" height="360">
+        <br><br>
+
+        <!-- ปุ่ม 4 ปุ่ม -->
+        <button class="btn btn1" onclick="window.location.href='gamewinner.html'"><b>ภาพที่1</b></button>
+        <button class="btn btn2" onclick="window.location.href='game_over.html'"><b>ภาพที่2</b></button>
+    </center>
+</body>
+</html>

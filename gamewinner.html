@@ -1,0 +1,54 @@
+<html>
+<head>
+    <title>Chemical Quiz</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center; /* จัดให้อยู่กลางแนวนอน */
+            align-items: center;     /* จัดให้อยู่กลางแนวตั้ง */
+            flex-direction: column;  /* ให้ปุ่มอยู่ใต้ข้อความ */
+            background-color: #fff;  /* สีพื้นหลังดำ */
+        }
+
+        .gameover {
+            font-size: 150px;        /* ขนาดตัวอักษรใหญ่ */
+            color: EBCB90;              /* สีตัวอักษร */
+            font-weight: bold;
+            text-align: center;
+            margin: 0 0 50px 0;      /* เว้นระยะด้านล่างให้ปุ่ม */
+        }
+
+        .btn {
+            background-color: #FFF;
+            border: none;
+            color: black;
+            padding: 50px 320px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 20px;
+            margin: 10px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #black;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="gameover">WINNER</div>
+    <button class="btn" onclick="window.location.href='home.html'">
+        <b><font size="100" color="EBCB90">กลับหน้าแรก</font></b>
+    </button>
+</body>
+</html>
